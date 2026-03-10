@@ -23,10 +23,10 @@ namespace demm040326.Forms
             this.SuspendLayout();
 
             // lblTitle
-            this.lblTitle.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            this.lblTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
             this.lblTitle.Location = new Point(55, 20);
             this.lblTitle.Size = new Size(330, 35);
-            this.lblTitle.Text = "Сервисный центр IT-Can";
+            this.lblTitle.Text = "Сервисный центр бытовой техники";
             this.lblTitle.TextAlign = ContentAlignment.MiddleCenter;
 
             // lblLogin
@@ -73,7 +73,7 @@ namespace demm040326.Forms
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.StartPosition = FormStartPosition.CenterScreen;
-            this.Text = "Авторизация — IT-Can";
+            this.Text = "Авторизация";
             this.ResumeLayout(false);
             this.PerformLayout();
         }
